@@ -1,0 +1,40 @@
+.auth-popup {
+  width: 350px;
+  height: 60px;
+  position: fixed;
+  text-align: center;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255,255,255,0.08);
+  border: 1.5px solid rgba(255,255,255,0.25);
+  backdrop-filter: blur(6px);
+  padding: 12px 28px;
+  border-radius: 12px;
+  font-size: 15px;
+  color: white;
+  z-index: 9999;
+  animation: slideDownPOP 0.4s ease, fadeOut 1s ease 2.5s forwards;
+}
+
+/* success type */
+.auth-popup.success {
+  border-color: rgb(44, 144, 137);
+  box-shadow: 0 0 12px rgb(44, 144, 137);
+}
+
+/* error type */
+.auth-popup.error {
+  border-color: rgb(255, 90, 90);
+  box-shadow: 0 0 12px rgb(255, 70, 70);
+}
+
+/* animations */
+@keyframes slideDownPOP {
+  from { transform: translate(-50%, -30px); opacity: 0; }
+  to { transform: translate(-50%, 0); opacity: 1; }
+}
+
+@keyframes fadeOut {
+  to { opacity: 0; }
+}

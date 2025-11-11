@@ -1,0 +1,19 @@
+.Login-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Left side visuals */
+.LoginLeft-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-right: 40px;
+}
+
+.loginImg{
+    width: 80%;
+    height: 85%;
+}

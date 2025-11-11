@@ -1,0 +1,60 @@
+.side-panel {
+  width: 230px;
+  height: 100vh;
+  background: #000;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+  color: white;
+  position: fixed;
+}
+
+.SPlogo-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 20px;
+  margin-bottom: 40px;
+}
+
+.SPlogo-img {
+  width: 35px;
+  height: 35px;
+  border-radius: 10px;
+}
+
+.menu-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-list li {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  padding: 12px 20px;
+  cursor: pointer;
+  color: white;
+  transition: background 0.25s;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.menu-list li .SPicon {
+  display: flex;
+  font-size: 18px;
+}
+/* .menu-list li .SPtext {
+  white-space: nowrap;
+} */
+
+
+.menu-list li:hover{
+  background-color: rgb(59, 55, 55);
+}
+
+.menu-list li.active {
+  background: rgb(44, 144, 137);
+}

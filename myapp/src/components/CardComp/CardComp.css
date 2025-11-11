@@ -1,0 +1,35 @@
+
+.outerBox{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 250px;
+    height: 300px;
+    border-radius: 10px;
+    background-color: rgb(29 28 32);
+}
+
+.innerBox1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    height: 200px;
+    background-color:  rgb(44, 144, 137);
+    border-radius: 10px;
+}
+
+.innImgContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    height: 200px;
+}
+
+.innImg{
+    width: 70%;
+    height: 70%;
+    object-fit: fill;
+}
