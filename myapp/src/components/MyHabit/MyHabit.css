@@ -1,0 +1,15 @@
+.today-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.modal-input-habit{
+    width: 93%;
+    padding: 10px 12px;
+    background: #0b0b0b;
+    border: 1px solid rgba(255, 255, 255, 0.04);
+    color: #ddd;
+    border-radius: 8px;
+    outline: none;
+}

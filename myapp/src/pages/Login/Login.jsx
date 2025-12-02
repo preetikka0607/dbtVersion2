@@ -2,12 +2,13 @@ import './Login.css';
 import '..//SignUp/SignUp.css';
 import LoginImg from '..//..//assets/logIn.png';   // use your own image
 import logoRT from '..//..//assets/logoRT.png';
-import { useState } from "react";
+import { useState, useRef } from "react";
 import { FaUser, FaLock, FaEye, FaEyeSlash } from "react-icons/fa";
 import { Link } from "react-router-dom";
 import axios from "axios";
 import AuthPopUp from '../../components/AuthPopUp/AuthPopUp';
 import { useNavigate } from "react-router-dom";
+import ToastContainer from "../../components/Toast/ToastContainer";
 
 const Login = () => {
   const [showPassword, setShowPassword] = useState(false);
@@ -15,6 +16,7 @@ const Login = () => {
   const [password, setPassword] = useState("");
   const [popup, setPopup] = useState({ show: false, message: "", type: "" });
   const navigate = useNavigate();
+  const toastRef = useRef();
 
   const showMessage = (msg, tp="error") => {
     setPopup({ show: true, message: msg, type: tp });
@@ -33,31 +35,41 @@ const Login = () => {
       // check success using message OR user object
       if (response.data.user) {
         // alert("✅ Login Successful!");
-        showMessage("Login Successful", "success");
+           // Store JWT token
+          localStorage.setItem("token", response.data.token);
+
+          // ⭐ Store userId here
+          localStorage.setItem("userId", response.data.user.id);
+          console.log(localStorage.getItem("userId"));
+        // showMessage("Login Successful", "success");
+        toastRef.current.show("You've Logged in Successfully!!","success");
         setTimeout(() => {
-        navigate("/dashboard");  // ✅ redirect happens here
+        navigate("/app");  // ✅ redirect happens here
       }, 800);
         // navigate or store user in state/localStorage
       } else {
         // alert("⚠️ Login failed!");
-        showMessage("Login Failed");
+        // showMessage("Login Failed");
+        toastRef.current.show("Login Failed","error");
       }
     } catch (error) {
     //   alert(error.response?.data?.message || "Something went wrong");
       const alrttext = error.response?.data?.message || "Something went wrong";
-      showMessage(alrttext);
+      toastRef.current.show(alrttext,"error");
+      // showMessage(alrttext);
     }
 };
 
   return (
     <div className='outer-form-container'>
-        {popup.show && (
+      <ToastContainer ref={toastRef} />
+        {/* {popup.show && (
         <AuthPopUp 
           message={popup.message} 
           type={popup.type}
           onClose={() => setPopup({ ...popup, show: false })}
         />
-      )}
+      )} */}
       <div className='SignUp-container'>
 
         {/* LEFT SIDE */}

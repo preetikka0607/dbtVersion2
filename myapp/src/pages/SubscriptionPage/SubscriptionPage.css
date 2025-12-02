@@ -1,0 +1,174 @@
+/* Whole page layout */
+.sub-container {
+  padding: 40px;
+  color: #e5e7eb;
+  background: #0f172a; /* Dark navy */
+  min-height: 100vh;
+  text-align: center;
+}
+
+/* Title */
+.sub-title {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #f8fafc;
+}
+
+/* Card wrapper */
+.sub-plans {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Individual card */
+.sub-card {
+  width: 320px;
+  padding: 28px;
+  background: #1e293b; /* Darker panel */
+  border-radius: 18px;
+  border: 1px solid #334155;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+  transition: 0.3s ease;
+  position: relative;
+}
+
+.sub-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+}
+
+/* Popular card highlight */
+.sub-popular {
+  border: 2px solid #14b8a6; /* Teal accent */
+}
+
+.badge {
+  position: absolute;
+  top: -12px;
+  right: -12px;
+  background: #14b8a6;
+  padding: 6px 14px;
+  font-size: 12px;
+  border-radius: 20px;
+  color: white;
+  font-weight: bold;
+}
+
+/* Texts */
+.sub-name {
+  font-size: 22px;
+  margin-bottom: 12px;
+  color: #f8fafc;
+}
+
+.sub-price {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #38bdf8; /* Light blue */
+}
+
+.sub-save {
+  color: #34d399;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Features list */
+.sub-list {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  margin: 20px 0;
+}
+
+.sub-list li {
+  margin-bottom: 8px;
+  padding-left: 20px;
+  position: relative;
+  color: #cbd5e1;
+}
+
+.sub-list li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #14b8a6;
+}
+
+/* Button */
+.sub-btn {
+  width: 100%;
+  padding: 12px;
+  background: #14b8a6;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.sub-btn:hover {
+  background: #0d9488;
+}
+
+/* Main container for the pricing section */
+.pricing-container {
+  background-color: #2faa9c36; /* Dark background */
+  padding: 20px;
+  border-radius: 10px;
+  width: 280px;
+  color: #f8fafc; /* Text color */
+  font-family: 'Arial', sans-serif;
+}
+
+/* Pricing details text */
+.price-details p {
+  margin: 10px 0;
+  font-size: 16px;
+  color: #e5e7eb;
+}
+
+/* Original price */
+.original-price {
+  text-decoration: line-through;
+  font-size: 18px;
+  color: #9ca3af; /* Light grey for original price */
+}
+
+/* Regular price with discount percentage */
+.regular-price {
+  font-size: 20px;
+  font-weight: bold;
+  color: #eab308; /* Yellow color for regular price */
+}
+
+/* Discount percentage */
+.discount {
+  font-size: 14px;
+  color: #10b981; /* Green color for discount */
+  font-weight: normal;
+}
+
+/* Offer price with highlight */
+.offer-price {
+  font-size: 22px;
+  font-weight: bold;
+  color: #22c55e; /* Green for offer price */
+}
+
+/* Coupon code display */
+.coupon-code {
+  font-size: 16px;
+  color: #4ade80; /* Light green for coupon code */
+}
+
+.coupon {
+  font-weight: bold;
+  font-size: 18px;
+  color: #10b981; /* Green for coupon */
+}
+

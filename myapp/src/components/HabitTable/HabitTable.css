@@ -1,0 +1,9 @@
+.habit-table-container{
+  max-height: 360px; /* you can adjust (300px–600px) based on your layout */
+  overflow-y: auto;
+  overflow-x: hidden; /* keep horizontal clean unless you have many columns */
+
+  /* Optional: Smooth scrollbar style */
+  scrollbar-width: thin;
+  scrollbar-color: #00e0c639 #1a1a1a;
+}
